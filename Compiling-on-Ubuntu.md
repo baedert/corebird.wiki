@@ -10,5 +10,7 @@ sudo apt-get install -y \
   libjson-glib-dev \
   libgstreamer-plugins-base1.0-dev \
   valac \
-  libxml2-utils
+  libxml2-utils \
+  sqlite3 \
+  libsqlite3-dev
 ```

@@ -6,11 +6,11 @@ sudo apt-get install -y \
   intltool \
   libgtk-3-dev \
   librest-dev \
-  libgee-0.8-dev \
   libjson-glib-dev \
   libgstreamer-plugins-base1.0-dev \
   valac \
   libxml2-utils \
   sqlite3 \
-  libsqlite3-dev
+  libsqlite3-dev \
+  libgspell-1-dev
 ```
